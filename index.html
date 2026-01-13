@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejandro Garcia | Analista de Datos y Negocio</title>
+    <!-- Tailwind CSS para estilos rápidos y responsivos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter para un look moderno y técnico -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Gris muy claro de fondo */
+        }
+        .glass-panel {
+            background: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-radius: 0.75rem;
+            border: 1px solid #e5e7eb;
+        }
+        .skill-tag {
+            background-color: #eff6ff; /* Azul muy claro */
+            color: #1e40af; /* Azul oscuro */
+            border: 1px solid #dbeafe;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #1e3a8a, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        
+        <!-- BLOQUE 1: ENCABEZADO (Perfil Header) -->
+        <header class="glass-panel p-8 mb-6 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+            <!-- Decorative background element -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-blue-50 rounded-full -mr-32 -mt-32 z-0 opacity-50"></div>
+
+            <div class="z-10 text-center md:text-left w-full">
+                <div class="flex flex-col md:flex-row justify-between items-start">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-2">ALEJANDRO GARCIA</h1>
+                        <h2 class="text-xl md:text-2xl font-semibold text-blue-600 mb-4">Analista de Datos y Negocio | Marketing Intelligence & Reporting</h2>
+                        
+                        <div class="flex flex-wrap justify-center md:justify-start gap-4 text-sm text-slate-600 mb-6">
+                            <span class="flex items-center gap-2"><i class="fas fa-map-marker-alt text-blue-500"></i> Barcelona</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-phone text-blue-500"></i> +34 654 413 172</span>
+                            <a href="mailto:alejandro42bnc@gmail.com" class="flex items-center gap-2 hover:text-blue-600 transition"><i class="fas fa-envelope text-blue-500"></i> alejandro42bnc@gmail.com</a>
+                            <a href="https://aledigitale.tech" target="_blank" class="flex items-center gap-2 hover:text-blue-600 transition"><i class="fas fa-link text-blue-500"></i> aledigitale.tech</a>
+                        </div>
+                    </div>
+                    
+                    <!-- CTAs / Botones de Acción -->
+                    <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto mt-4 md:mt-0">
+                        <a href="./CV ALEJANDRO.pdf" download class="btn-primary bg-slate-800 text-white px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 hover:bg-slate-700">
+                            <i class="fas fa-file-download"></i> Descargar CV
+                        </a>
+                        <a href="https://wa.me/34654413172" target="_blank" class="btn-primary bg-green-600 text-white px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 hover:bg-green-700">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="mailto:alejandro42bnc@gmail.com" class="btn-primary bg-blue-600 text-white px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 hover:bg-blue-700">
+                            <i class="fas fa-envelope"></i> Contactar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- BLOQUE 2: COLUMNA LATERAL (Skills & Datos) -->
+            <aside class="space-y-6">
+                <!-- Skills Panel -->
+                <div class="glass-panel p-6">
+                    <h3 class="text-lg font-bold text-slate-900 border-b pb-2 mb-4 flex items-center gap-2">
+                        <i class="fas fa-chart-pie text-blue-600"></i> SKILLS TÉCNICAS
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-sm text-slate-700 mb-2">Excel Avanzado</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Macros / VBA</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Tablas Dinámicas</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Power Query</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-sm text-slate-700 mb-2">Bases de Datos</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">MySQL</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">SQL</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Gestión Masiva</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-sm text-slate-700 mb-2">Visualización & Analytics</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Dashboards</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">KPIs Reporting</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Google Analytics</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-sm text-slate-700 mb-2">Programación</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">Python (Análisis)</span>
+                                <span class="skill-tag px-2 py-1 rounded text-xs font-medium">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Panel -->
+                <div class="glass-panel p-6">
+                    <h3 class="text-lg font-bold text-slate-900 border-b pb-2 mb-4 flex items-center gap-2">
+                        <i class="fas fa-graduation-cap text-blue-600"></i> FORMACIÓN
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="relative pl-4 border-l-2 border-blue-200">
+                            <h4 class="font-bold text-slate-800 text-sm">Máster en Marketing e Investigación de Mercados</h4>
+                            <p class="text-xs text-slate-500 mb-1">Universitat de Barcelona | 2021-2022</p>
+                            <p class="text-xs text-slate-600">Foco: Estadística aplicada al marketing e insights.</p>
+                        </div>
+                        <div class="relative pl-4 border-l-2 border-blue-200">
+                            <h4 class="font-bold text-slate-800 text-sm">Bootcamp Desarrollo (Backend/Data)</h4>
+                            <p class="text-xs text-slate-500 mb-1">IronHack | 2024</p>
+                            <p class="text-xs text-slate-600">Foco: Estructuras de datos y SQL.</p>
+                        </div>
+                        <div class="relative pl-4 border-l-2 border-blue-200">
+                            <h4 class="font-bold text-slate-800 text-sm">Contaduría Pública</h4>
+                            <p class="text-xs text-slate-500 mb-1">Universidad Santo Tomás</p>
+                            <p class="text-xs text-slate-600">Foco: Análisis financiero y auditoría.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages Panel -->
+                <div class="glass-panel p-6">
+                    <h3 class="text-lg font-bold text-slate-900 border-b pb-2 mb-4 flex items-center gap-2">
+                        <i class="fas fa-globe text-blue-600"></i> IDIOMAS
+                    </h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex justify-between">
+                            <span>Español</span>
+                            <span class="font-semibold text-blue-700">Nativo</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Inglés</span>
+                            <span class="font-semibold text-blue-700">B2 - Profesional</span>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- BLOQUE 3: CUERPO PRINCIPAL -->
+            <main class="lg:col-span-2 space-y-6">
+                
+                <!-- Perfil Analítico -->
+                <section class="glass-panel p-8 border-l-4 border-blue-600">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <i class="fas fa-bullseye text-blue-600"></i> PERFIL ANALÍTICO
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        Profesional con una capacidad única para conectar el análisis de datos con la estrategia de negocio. Combino la rigurosidad analítica de <span class="font-bold text-slate-800">10 años en el sector financiero</span> con la visión estratégica de un Máster en Marketing. Experto en limpiar datos, detectar patrones (insights) y traducir números complejos en reportes claros para la toma de decisiones. Busco aportar mi dominio de bases de datos y visión comercial para optimizar el crecimiento del negocio.
+                    </p>
+                </section>
+
+                <!-- Experiencia Profesional -->
+                <section class="glass-panel p-8">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                        <i class="fas fa-briefcase text-blue-600"></i> EXPERIENCIA PROFESIONAL
+                    </h3>
+                    
+                    <!-- Trabajo 1 -->
+                    <div class="mb-8 relative pb-8 border-l border-slate-200 pl-6 last:border-0 last:pb-0">
+                        <div class="absolute -left-1.5 top-1.5 w-3 h-3 bg-blue-600 rounded-full"></div>
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
+                            <h4 class="text-xl font-bold text-slate-800">Analista de Marketing & Datos</h4>
+                            <span class="text-sm font-medium text-blue-600 bg-blue-50 px-3 py-1 rounded-full">2022 – Actualidad</span>
+                        </div>
+                        <p class="text-slate-500 font-medium mb-4">Freelance / Agencia Propia | Barcelona</p>
+                        <ul class="space-y-3 text-slate-600">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-blue-500 text-xs"></i>
+                                <span><strong class="text-slate-700">Análisis de rendimiento de campañas digitales:</strong> Extracción de insights para optimizar la inversión y mejorar el ROI de los clientes.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-blue-500 text-xs"></i>
+                                <span><strong class="text-slate-700">Gestión de bases de datos:</strong> Limpieza y depuración para acciones de Email Marketing, asegurando la segmentación correcta del público objetivo.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-blue-500 text-xs"></i>
+                                <span><strong class="text-slate-700">Analítica Web:</strong> Configuración de herramientas de medición (Google Analytics) para monitorizar tráfico y conversiones.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Trabajo 2 -->
+                    <div class="relative pl-6 border-l border-slate-200">
+                        <div class="absolute -left-1.5 top-1.5 w-3 h-3 bg-slate-400 rounded-full"></div>
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
+                            <h4 class="text-xl font-bold text-slate-800">Analista de Riesgos y Cumplimiento (Data & Reporting)</h4>
+                            <span class="text-sm font-medium text-slate-500 bg-slate-100 px-3 py-1 rounded-full">2011 – 2021</span>
+                        </div>
+                        <p class="text-slate-500 font-medium mb-4">Sector Bancario (Scotiabank, Compensar, AV Villas)</p>
+                        <ul class="space-y-3 text-slate-600">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-slate-400 text-xs"></i>
+                                <span><strong class="text-slate-700">Análisis de Datos Masivos:</strong> Gestión y depuración de grandes volúmenes de datos financieros para identificar riesgos y oportunidades.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-slate-400 text-xs"></i>
+                                <span><strong class="text-slate-700">Reporting y KPIs:</strong> Elaboración de informes ejecutivos sobre indicadores de recuperación, morosidad y cumplimiento normativo (AML).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-slate-400 text-xs"></i>
+                                <span><strong class="text-slate-700">Calidad del Dato:</strong> Auditoría y verificación de la integridad de la información de clientes (Data Quality) para normativas estrictas.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check mt-1.5 text-slate-400 text-xs"></i>
+                                <span><strong class="text-slate-700">Detección de Patrones:</strong> Cruce de datos transaccionales, traduciendo comportamientos numéricos en alertas de negocio.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </section>
+            </main>
+        </div>
+
+        <footer class="mt-12 text-center text-slate-500 text-sm border-t border-slate-200 pt-8 pb-4">
+            <p>&copy; 2026 Alejandro Garcia. Todos los derechos reservados.</p>
+            <p class="mt-2">Desarrollado para <a href="https://aledigitale.tech" class="text-blue-600 hover:underline">aledigitale.tech</a></p>
+        </footer>
+    </div>
+
+    <!-- Script simple para interacción suave -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log("Portafolio cargado correctamente.");
+            
+            // Efecto suave de aparición al hacer scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-4');
+                    }
+                });
+            });
+
+            // Seleccionar elementos a animar
+            const sections = document.querySelectorAll('.glass-panel');
+            sections.forEach(section => {
+                section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
